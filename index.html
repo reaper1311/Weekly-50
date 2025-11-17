@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weekly $50 Investor</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Weekly $50 Investor</h1>
+    <p>Plan: invest $50 every Monday market open — we'll gather market data to help you decide.</p>
+  </header>
+
+  <main>
+    <section id="controls">
+      <label>Investment amount:
+        <input id="amount" type="number" value="50" min="1" />
+      </label>
+      <label>Target tickers (comma separated):
+        <input id="tickers" type="text" value="SPY,QQQ,AAPL" />
+      </label>
+      <button id="getData">Get latest market snapshot</button>
+      <button id="subscribeBtn">Enable notifications</button>
+      <button id="simulateBtn">Simulate Monday notification</button>
+    </section>
+
+    <section id="snapshot">
+      <h2>Market snapshot</h2>
+      <div id="loading">—</div>
+      <ul id="headlines"></ul>
+      <div id="tickersData"></div>
+    </section>
+
+    <section id="plan">
+      <h2>Your suggested allocation</h2>
+      <div id="allocation">No data yet — click "Get latest market snapshot".</div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Local demo PWA. Read README for full install & push-notification server instructions.</small>
+  </footer>
+
+  <script src="config.example.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

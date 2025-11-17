@@ -1,0 +1,20 @@
+{
+  "name": "Weekly $50 Investor",
+  "short_name": "Weekly50",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "description": "Gather market info and help you invest $50 every Monday market open.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
